@@ -1,0 +1,4 @@
+.venv
+.vscode
+*.lock
+__pycache__
